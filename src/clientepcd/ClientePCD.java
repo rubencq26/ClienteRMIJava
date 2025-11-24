@@ -8,7 +8,7 @@ import java.net.MalformedURLException;
 import java.rmi.Naming;
 import java.rmi.NotBoundException;
 import java.rmi.RemoteException;
-import p9_irremoto.IRemoto;
+import p9_iremoto.IRemoto;
 
 /**
  *
